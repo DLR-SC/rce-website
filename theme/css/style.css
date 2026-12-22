@@ -3265,5 +3265,20 @@ article.news-container  .entry {
   padding-top: 14px;
 }
 
+.notification {
+	box-shadow: 0 0 7px 1px #dddddd;
+	border: 1px solid #e6e6e6;
+	background-color: #ffa;
+	padding: 15px 15px 5px 15px;
+	margin: 15px 0;
+}
+
+.notification p {
+	padding: 0;
+	margin: 0 0 10px 0;
+	line-height: 1.5em;
+	font-size: 0.8em;
+}
+
 /* 37 - Download Page End
 ******************************************************/
